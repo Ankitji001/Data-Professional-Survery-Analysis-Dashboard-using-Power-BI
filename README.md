@@ -9,7 +9,7 @@ The objective is to transform survey responses into meaningful visual insights t
 ## Dashboard Preview
 
 <!-- Add your dashboard screenshot here -->
-![Data Professional Survey Dashboard](screenshots/dashboard.png)
+![Data Professional Survey Dashboard](Screenshots/Data-professional-screenshot-01.png)
 
 ## Key Metrics & Analysis
 
@@ -82,8 +82,8 @@ Through this project, I gained practical experience in:
 
 Aspiring Data Engineer | Data Analytics | Power BI | SQL | Python | Databricks
 
-- LinkedIn: [Add your LinkedIn profile]
-- GitHub: [Add your GitHub profile]
+- LinkedIn: https://www.linkedin.com/in/ankit-kumar-b61937299/
+
 
 ---
 
